@@ -1,0 +1,50 @@
+[
+ {
+  "id": "county",
+  "name": "洞口县",
+  "address": "湖南省邵阳市",
+  "keywords": "城区 县城 全县 东口 dongkou",
+  "poi": "B02E3015KH",
+  "ll": [
+   110.57596161961554,
+   27.060273504582735
+  ],
+  "share": "https://surl.amap.com/2AOZzn4OLfFS"
+ },
+ {
+  "id": "tcm",
+  "name": "洞口县中医医院",
+  "address": "洞口镇雪峰东路",
+  "keywords": "中医院 洞口中医院 洞口县中医院 中医医院 县中医院 医疗 综合医院",
+  "poi": "B0FFFZM2BQ",
+  "ll": [
+   110.5963423848152,
+   27.06501593670477
+  ],
+  "share": "https://surl.amap.com/2ALAL9hk1p0pg"
+ },
+ {
+  "id": "caie",
+  "name": "蔡锷小区",
+  "address": "雪峰东路与新华路交叉口北100米",
+  "keywords": "住宅区 小区 蔡鄂小区 蔡锷住宅区 蔡锷集资房 新华路",
+  "poi": "B0FFGOCL7E",
+  "ll": [
+   110.58932840824126,
+   27.06511386444128
+  ],
+  "share": "https://surl.amap.com/2AQyGu8696Zn"
+ },
+ {
+  "id": "snack",
+  "name": "零食很忙(邵阳洞口人民大会场店)",
+  "address": "文昌北路街道桔城路",
+  "keywords": "零食很忙 人民大会场店 零食 人民大会堂 零食店",
+  "poi": "B0J12UY0CJ",
+  "ll": [
+   110.57469427585599,
+   27.060549385629223
+  ],
+  "share": "https://surl.amap.com/2Onb2ffwV8wk"
+ }
+]

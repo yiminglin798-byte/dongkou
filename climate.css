@@ -1,0 +1,11 @@
+#dkWeather{display:none;position:fixed;right:var(--right,20px);top:calc(var(--top,18px) + 115px);z-index:9;color:#133d36;font:600 14px/1.4 system-ui}
+body:has(#dkFinder.active):not(:has(.modal.show,#map[open],#interface[hidden],#interface.clear,#modeList:not([hidden]))) #dkWeather{display:block}
+#dkWeather button{font:inherit;color:inherit;background:#fffef6f5;cursor:pointer;box-shadow:0 4px 12px #1b353325;padding:9px 15px;border-radius:13px;border:1px solid #ffffffad}
+#dkChoices{position:absolute;top:0;right:calc(100% + 8px);width:105px;background:#fffdf6;border-radius:14px;box-shadow:0 6px 34px #0f292d31;padding:4px}
+#dkChoices button{display:block;width:100%;box-shadow:none;padding:9px 5px;border-radius:10px}
+#dkChoices button[aria-pressed=true]{background:#1e5548;color:white}
+#dkChoices button:hover{background:#dceee6;color:#135240}
+#showers{position:fixed;inset:0;pointer-events:none;z-index:2;width:100%;height:100%;display:block}
+@media(max-width:660px){#dkWeather{top:calc(var(--top,12px) + 96px);font-size:12px}#dkWeather button{padding:8px 11px}}
+
+#talk{display:none!important}

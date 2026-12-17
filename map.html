@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover">
+<title>洞口漫游 · 高德地图与城区漫游</title><meta name="theme-color" content="#143e38">
+<script>if(/^#dk-|^#.*\//.test(location.hash))location.replace('./roam.html'+location.search+location.hash)</script>
+<link rel="stylesheet" href="home.css"><script defer src="map.js"></script><script defer src="home.js"></script></head>
+<body>
+<aside>
+<header>
+<svg class="view" viewBox="0 0 360 145" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#123d37"/><stop offset="1" stop-color="#478978"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#e6dca8"/><stop offset="1" stop-color="#82bda3"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h360v145H0z"/><circle fill="#ffdb93" cx="291" cy="47" r="22"/>
+<path fill="#6a9d83" d="M80 128l90-59 17 4 37-27 20 8 15-6 35 14 22-13 17 3 27-21v114z"/>
+<path fill="#377665" d="M100 124l81-39 19-5 26-15 23 3 30 11 36-21 19 2 26-16v101z"/>
+<path fill="#265e51" d="M0 85l69 10 64 3 61-22 30 6 23 13 46-19 18 3 49-11v77H0z"/>
+<path fill="url(#water)" d="M0 140q80-43 204-36l156-13v54H0z"/>
+<g fill="none" stroke="#173e35" stroke-width="3"><path d="M155 118l205-19M166 123q15-32 40-5 20-34 43-3 15-34 42-5 18-34 39-3 16-26 30-8"/><path stroke-width="1" d="M162 114l198-19"/></g>
+<path fill="#183f37" d="M0 73l93 30 28 3 70 15 58 3-121 21H0zM360 89l-40 24-52 10 48 4 44-5z"/>
+<path fill="#0f352f" d="M0 107l120 22 51 4 35 12H0zm360 11l-114 18-18 9h132z"/>
+<path fill="none" stroke="#ffedc9" d="M219 27l6 2 5-4m2 10 4 2 4-4m-26 94h37m-51 10h21m60-19h15"/>
+</svg>
+<div><small>湖南　/　邵阳</small><h1>洞口漫游</h1></div>
+<a id="roam" href="./roam.html#dk-county/sky/day" title="进入示意场景"><svg viewBox="0 0 24 24"><path d="m12 2 10 5v10l-10 5-10-5V7zM2 7l10 5 10-5M12 12v10"/></svg>三维漫游</a>
+</header>
+<div class="body">
+<form><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="搜索洞口县" maxlength="55" placeholder="搜道路、店铺、小区门牌…" required><button disabled>搜索</button></form>
+<h2>地点直达</h2>
+<nav aria-label="地点直达"></nav>
+<div class="tours" aria-label="漫游选景">
+<h2>漫游选景</h2>
+<div><a href="./roam.html?weather=shower#dk-market/walk/night"><i></i>砚龙夜雨</a>
+<a href="./lanes.html"><i></i>小区门牌</a>
+<a href="./roam.html?weather=clearing#dk-shanmen/sky/day"><i></i>山门桥</a>
+<a href="./roam.html?weather=mist#dk-bridge1/sky/day"><i></i>江上晨雾</a></div>
+</div>
+<section><h2>全县查找</h2>
+<div id="tags"></div></section>
+</div>
+<footer><a href="sources.html">地图来源与说明 ↗</a><span>三维为示意场景</span></footer>
+</aside>
+<main>
+<div class="tools"><strong aria-live="polite">洞口县</strong>
+<div id="layers"><button disabled data-type="roadmap" aria-pressed="true">标准</button><button disabled data-type="satellite" aria-pressed="false">卫星</button></div>
+<a id="out" href="https://surl.amap.com/2AOZzn4OLfFS" target="_blank" rel="noopener noreferrer">高德打开 ↗</a></div>
+<div id="map"><p>正在打开地图…</p></div>
+<div class="note"><span id="where"></span><a id="pano" hidden target="_blank" rel="noopener noreferrer">砚龙路街景 · 2020 ↗</a><button id="retry">重新加载</button><a href="sources.html">说明</a></div>
+</main></body></html>
